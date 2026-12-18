@@ -1,0 +1,17 @@
+شوتر إكس - النسخة المستقلة (الإصدار الجديد)
+
+ملفات المشروع: index.html و server.js و package.json
+
+التشغيل على جهازك:
+1) ثبّت Node.js (18 أو أعلى).
+2) في مجلد المشروع: npm install
+3) node server.js
+4) افتح http://localhost:3000
+
+اللعب الجماعي عبر الإنترنت:
+ارفع المجلد على Render (Web Service) بالإعدادات:
+Build Command: npm install
+Start Command: node server.js
+ثم شارك الرابط مع أخوك.
+
+three.min.js: إذا حطيته جنب index.html تشتغل اللعبة بدون إنترنت (إصدار r128).
